@@ -192,6 +192,46 @@ Self-directed, fully-cited investigations — each one traced to peer-reviewed s
 
     [:octicons-arrow-right-24: How this is graded](methodology.md)
 
+-   :material-flask-outline:{ .lg .middle } __Apple Cider Vinegar: Benefits, Retraction, and Risks__
+
+    ---
+
+    Some small trials suggest glucose effects, but durable weight loss remains uncertain. A prominent weight-loss trial was retracted. Acid exposure creates real risks.
+
+    [:octicons-arrow-right-24: Read the research](apple-cider-vinegar.md)
+
+-   :material-flask-outline:{ .lg .middle } __Caffeine: Dose, Timing, Sleep, and Performance__
+
+    ---
+
+    Caffeine can improve acute performance, but dose and timing change its sleep cost. A general daily safety level does not guarantee undisturbed sleep.
+
+    [:octicons-arrow-right-24: Read the research](caffeine-dose-timing.md)
+
+-   :material-flask-outline:{ .lg .middle } __Floss, Interdental Brushes, and Water Flossers__
+
+    ---
+
+    No tool wins for every mouth. Brushes suit spaces they fit, floss suits tight contacts, and water flossers can be useful adjuncts. Long-term disease evidence remains limited.
+
+    [:octicons-arrow-right-24: Read the research](interdental-cleaning.md)
+
+-   :material-flask-outline:{ .lg .middle } __Psyllium Fiber: Constipation, Cholesterol, and Glucose__
+
+    ---
+
+    Psyllium can help constipation and modestly lower LDL cholesterol. Glucose effects depend on baseline control. It needs adequate liquid and does not replace a varied diet.
+
+    [:octicons-arrow-right-24: Read the research](psyllium-fiber.md)
+
+-   :material-flask-outline:{ .lg .middle } __Protein: Daily Needs, Meal Size, and Timing__
+
+    ---
+
+    For muscle training, total protein and consistent exercise matter more than a narrow shake deadline. Meal size is not an absorption ceiling. Medical context changes the target.
+
+    [:octicons-arrow-right-24: Read the research](protein-needs-timing.md)
+
 </div>
 
 !!! info "Unlisted"
