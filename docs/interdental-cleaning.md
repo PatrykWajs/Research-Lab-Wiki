@@ -39,7 +39,7 @@ Floss remains useful for tight contacts. Water flossers may help people who stru
 
 ## Water-flosser results need device and time limits
 
-A newer ultrasonic-device trial reported greater gingival improvements than floss after 4 weeks, while plaque-index reductions did not differ significantly between groups. That result concerns the tested device and short follow-up. It does not establish that every water flosser prevents tooth loss or outperforms fitted interdental brushes. The publisher reports support from Panasonic Marketing Europe GmbH and 62 male completers. [^S5]
+A newer ultrasonic-device trial reported greater gingival improvements than floss after 4 weeks, while plaque-index reductions did not differ significantly between groups. That result concerns the tested device and short follow-up. It does not establish that every water flosser prevents tooth loss or outperforms fitted interdental brushes. The publisher reports support from Panasonic Marketing Europe GmbH and 62 completers, including 45 women and 17 men. [^S5]
 
 The practical conclusion is a fitted, usable adjunct rather than a universal winner. Home cleaning supports, but cannot replace, the professional treatment needed for periodontitis. The national toolkit and periodontal guidance should be read alongside the low-certainty comparative trial evidence. [^S4] [^S7]
 
