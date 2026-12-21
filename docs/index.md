@@ -232,6 +232,14 @@ Self-directed, fully-cited investigations — each one traced to peer-reviewed s
 
     [:octicons-arrow-right-24: Read the research](protein-needs-timing.md)
 
+-   :material-flask-outline:{ .lg .middle } __Fluoride vs Hydroxyapatite Toothpaste: Cavities, Sensitivity, and Safety__
+
+    ---
+
+    Fluoride has the stronger established cavity-prevention evidence. Hydroxyapatite has promising, formulation-specific trials, but universal equivalence is unproven. Sensitivity relief, enamel experiments, and ingredient safety answer different questions.
+
+    [:octicons-arrow-right-24: Read the research](fluoride-vs-hydroxyapatite-toothpaste.md)
+
 </div>
 
 !!! info "Unlisted"

@@ -48,6 +48,7 @@ PAGES = {
         "](vitamin-c.md)":            "](vitamini-c.md)",
         "](cold-exposure.md)":        "](ekthesi-sto-kryo.md)",
         "](electric-vs-manual-toothbrush.md)": "](ilektriki-enanti-cheirokinitis-odontovourtsas.md)",
+        "](fluoride-vs-hydroxyapatite-toothpaste.md)": "](fthorio-enanti-ydroxyapatiti-odontokrema.md)",
         "](protein-needs-timing.md)": "](proteini-posotita-kai-chronos.md)",
         "](psyllium-fiber.md)": "](psyllio-fytikes-ines.md)",
         "](interdental-cleaning.md)": "](mesodontios-katharismos.md)",

@@ -64,6 +64,9 @@ extra_css:
 extra_javascript:
   - assets/js/rlw-quiz.js
 
+hooks:
+  - hooks/toothpaste_language.py
+
 plugins:
   - search:
       separator: '[\s\-\.]+'
@@ -118,6 +121,7 @@ nav:
       - "Floss, Interdental Brushes, and Water Flossers": interdental-cleaning.md
       - "Psyllium Fiber: Constipation, Cholesterol, and Glucose": psyllium-fiber.md
       - "Protein: Daily Needs, Meal Size, and Timing": protein-needs-timing.md
+      - "Fluoride vs Hydroxyapatite Toothpaste: Cavities, Sensitivity, and Safety": fluoride-vs-hydroxyapatite-toothpaste.md
   - Methodology: methodology.md
   - Ελληνικά:
       - BPA στις Θερμικές Αποδείξεις: el/bpa-thermikes-apodeixeis.md
@@ -148,3 +152,4 @@ nav:
       - "Νήμα, μεσοδόντια βουρτσάκια και στοματικοί καταιονιστήρες": el/mesodontios-katharismos.md
       - "Ψύλλιο: δυσκοιλιότητα, χοληστερόλη και γλυκόζη": el/psyllio-fytikes-ines.md
       - "Πρωτεΐνη: ημερήσια ποσότητα, μέγεθος γεύματος και χρόνος": el/proteini-posotita-kai-chronos.md
+      - "Οδοντόκρεμα με φθόριο ή υδροξυαπατίτη: τερηδόνα, ευαισθησία και ασφάλεια": el/fthorio-enanti-ydroxyapatiti-odontokrema.md
