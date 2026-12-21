@@ -7,9 +7,19 @@ import re
 
 
 def on_post_page(output, *, page, config):
-    if page.file.src_uri != 'el/fthorio-enanti-ydroxyapatiti-odontokrema.md':
+    languages = {
+        'fluoride-vs-hydroxyapatite-toothpaste.md': 'en',
+        'el/fthorio-enanti-ydroxyapatiti-odontokrema.md': 'el',
+    }
+    language = languages.get(page.file.src_uri)
+    if not language:
         return output
-    output, roots = re.subn(r'''(<html\b[^>]*\blang=)(?:"[^"]*"|'[^']*'|[^\s>]+)''', r'\1"el"', output, count=1)
-    output, articles = re.subn(r'<article(?=\s)', '<article lang="el"', output, count=1)
+    output, roots = re.subn(r'''(<html\b[^>]*\blang=)(?:"[^"]*"|'[^']*'|[^\s>]+)''', lambda m: m.group(1)+'"'+language+'"', output, count=1)
+    output, articles = re.subn(r'<article(?=\s)', '<article lang="'+language+'"', output, count=1)
+    # Material's instant loader re-creates inline scripts without their type.
+    # Inert templates keep JSON as data while the shared quiz reader supports both.
+    output, banks = re.subn(r'<script\b(?=[^>]*\bclass=["\']?rlw-quiz-data)[^>]*>(.*?)</script>',
+                            r'<template class="rlw-quiz-data">\1</template>', output, count=1, flags=re.S)
     assert roots == articles == 1, ('Greek page language anchors changed', roots, articles, re.findall(r'<(?:html|article)\b[^>]*>', output)[:2])
+    assert banks == 1, 'Quiz bank anchor changed'
     return output
