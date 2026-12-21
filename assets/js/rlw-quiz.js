@@ -63,10 +63,10 @@
   }
 
   function readBank(node) {
-    var s = node.querySelector("script.rlw-quiz-data");
+    var s = node.querySelector("script.rlw-quiz-data, template.rlw-quiz-data");
     if (!s) return null;
     try {
-      var d = JSON.parse(s.textContent);
+      var d = JSON.parse(s.content ? s.content.textContent : s.textContent);
       var qs = d && d.questions ? d.questions : (Array.isArray(d) ? d : null);
       if (!qs) return null;
       // keep only well-formed items
@@ -197,6 +197,9 @@
   function authorError(node, msg) { node.textContent = ""; node.appendChild(el("div", "rlw-quiz-err", msg)); }
 
   function hydrateAll() {
+    // Material retains the root element during instant navigation.
+    var article = document.querySelector("article[lang]");
+    document.documentElement.lang = article ? article.lang : "en";
     var nodes = document.querySelectorAll(".rlw-quiz:not([data-rlw-ready])");
     if (!nodes.length) return;
     nodes.forEach(function (n) {
