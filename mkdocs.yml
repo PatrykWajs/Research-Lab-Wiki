@@ -62,7 +62,7 @@ extra_css:
   - stylesheets/rlw-quiz.css
 
 extra_javascript:
-  - assets/js/rlw-quiz.js
+  - assets/js/rlw-quiz.js?v=20261221-templates
 
 hooks:
   - hooks/toothpaste_language.py
